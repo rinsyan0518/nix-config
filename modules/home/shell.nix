@@ -7,11 +7,11 @@ in
 
   home.file = {
     ".zshenv".source = link "dots/zshenv";
-    ".direnvrc".source = link "dots/direnvrc";
   };
 
   xdg.configFile = {
     "zsh".source = link "xdg_config/zsh";
+    "direnv".source = link "xdg_config/direnv";
     "sheldon".source = link "xdg_config/sheldon";
     "starship.toml".source = link "xdg_config/starship.toml";
   };
