@@ -11,12 +11,20 @@
     { self, nix-config, ... }:
     let
       inherit (nix-config.lib) mkDarwin mkHome;
+
+      # 書き換えるのはここだけ。マシンごとに違うなら、各構成で直接書く
+      username = "CHANGE_ME";
+      dotfilesDir = "CHANGE_ME"; # ホームディレクトリからの相対パス
+
+      common = {
+        dotfiles.dir = dotfilesDir;
+      };
     in
     {
       inherit (nix-config) packages;
 
       darwinConfigurations.my-mac = mkDarwin {
-        username = "CHANGE_ME";
+        inherit username;
         rev = self.rev or self.dirtyRev or null;
         # 共通のアプリが要らなければ darwinModules.base だけにする
         modules = [
@@ -25,15 +33,17 @@
         ];
         homeModules = [
           nix-config.homeModules.workstation
+          common
           ./hosts/my-mac/home.nix
         ];
       };
 
       homeConfigurations.my-linux = mkHome {
-        username = "CHANGE_ME";
+        inherit username;
         system = "x86_64-linux";
         modules = [
           nix-config.homeModules.workstation
+          common
           ./hosts/my-linux.nix
         ];
       };
