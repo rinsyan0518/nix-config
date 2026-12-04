@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Bash(nix)",
+      "Bash(nix *)",
+      "Bash(nix-*)",
+      "Bash(darwin-rebuild*)",
+      "Bash(home-manager*)",
+      "Bash(sudo *)",
+      "Bash(brew *)",
+      "Bash(defaults write *)",
+      "Bash(defaults delete *)",
+      "Bash(defaults import *)",
+      "Bash(launchctl *)",
+      "Bash(systemctl *)",
+      "Bash(apt *)",
+      "Bash(apt-get *)",
+      "Bash(pacman *)",
+      "Bash(chsh *)",
+      "Bash(make *)",
+      "Bash(just *)",
+      "Bash(/nix/*)",
+      "Bash(/run/current-system/*)",
+      "Bash(/etc/profiles/*)",
+      "Bash(./result/*)",
+      "Bash(result/*)",
+      "Bash(sh)",
+      "Bash(sh *)",
+      "Bash(bash)",
+      "Bash(bash *)",
+      "Bash(zsh)",
+      "Bash(zsh *)",
+      "Bash(eval *)"
+    ],
+    "ask": [
+      "Edit(./.claude/**)",
+      "Bash(git push *)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": false,
+    "failIfUnavailable": true,
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "api.github.com",
+        "raw.githubusercontent.com",
+        "codeload.github.com"
+      ]
+    }
+  }
+}

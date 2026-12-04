@@ -1,0 +1,7 @@
+# 公開しない構成の下書き
+/private/
+
+.direnv/
+/.pre-commit-config.yaml
+result
+result-*
