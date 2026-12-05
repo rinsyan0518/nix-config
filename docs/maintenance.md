@@ -6,9 +6,9 @@
 make update && make build && make switch
 ```
 
-うまくいったら `flake.lock` をコミットする。
+`make update` は `flake.lock` の更新をコミットまでする。
 
-- `make build` が失敗したら `git checkout flake.lock` で戻し、数日おいてやり直す (多くは unstable 側の一時的な問題)。
+- `make build` が失敗したら `git reset --keep HEAD~1` で戻し、数日おいてやり直す (多くは unstable 側の一時的な問題)。
 - Homebrew のアプリは適用時には更新しない (`brew upgrade` で更新する)。
 
 ### 土台の版を上げる (5月と11月)

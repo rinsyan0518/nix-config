@@ -10,7 +10,7 @@ nix-darwin と home-manager でマシンの環境を管理する設定。
 
 ```
 make switch   # 適用する
-make update   # flake.lock を更新する
+make update   # flake.lock を更新してコミットする
 ```
 
 ## ドキュメント

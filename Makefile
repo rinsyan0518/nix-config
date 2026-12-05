@@ -16,5 +16,6 @@ build:
 switch:
 	sudo darwin-rebuild switch --flake .#$(HOST)
 
+# 適用前にコミットする。失敗したら git reset --keep HEAD~1 で戻す
 update:
-	nix flake update
+	nix flake update --commit-lock-file
