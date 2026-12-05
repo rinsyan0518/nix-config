@@ -108,6 +108,7 @@
         tmux = ./modules/home/tmux.nix;
         mise = ./modules/home/mise.nix;
         ghostty = ./modules/home/ghostty.nix;
+        herdr = ./modules/home/herdr.nix;
         cli-core = ./modules/home/cli-core.nix;
         cli-extra = ./modules/home/cli-extra.nix;
         base = ./modules/home/profiles/base.nix;

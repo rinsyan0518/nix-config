@@ -7,7 +7,6 @@
     d2
     exiftool
     gitleaks
-    herdr
     pandoc
     python3Packages.weasyprint
   ];
