@@ -5,7 +5,7 @@ in
 {
   imports = [ ./dotfiles.nix ];
 
-  home.file.".vimrc".source = link "dots/vimrc";
+  xdg.configFile."vim".source = link "xdg_config/vim";
   xdg.configFile."nvim".source = link "xdg_config/nvim";
 
   home.packages = with pkgs.unstable; [
