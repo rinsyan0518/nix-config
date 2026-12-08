@@ -10,6 +10,7 @@
     ghq
     delta
     difftastic
+    hunk
     subversion
   ];
 }

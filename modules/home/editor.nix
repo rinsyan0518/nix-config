@@ -11,5 +11,7 @@ in
   home.packages = with pkgs.unstable; [
     vim
     neovim
+    tree-sitter
+    ast-grep
   ];
 }

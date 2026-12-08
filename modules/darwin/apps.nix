@@ -14,6 +14,7 @@
       "ghostty"
       "deepl"
       "claude"
+      "claude-code"
     ];
   };
 }
