@@ -20,12 +20,8 @@
     "dotnet-sdk"
   ];
 
-  # mas は nix-darwin が用意するので入れなくてよい。一覧から消してもアンインストールされない
   homebrew.masApps = {
     "Slack" = 803453959;
-    "Pages" = 409201541;
-    "Numbers" = 409203825;
-    "Keynote" = 409183694;
     "LINE" = 539883307;
     "Kindle" = 302584613;
     "Sequel Ace" = 1518036000;

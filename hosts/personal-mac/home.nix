@@ -7,7 +7,5 @@
     d2
     exiftool
     gitleaks
-    pandoc
-    python3Packages.weasyprint
   ];
 }
