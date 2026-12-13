@@ -15,7 +15,7 @@
     "obsidian"
     "nordvpn"
     "logi-options+"
-    "balenaetcher"
+    "etcher"
     "unity-hub"
     "dotnet-sdk"
   ];
