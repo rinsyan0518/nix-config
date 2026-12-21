@@ -18,6 +18,7 @@
     "etcher"
     "unity-hub"
     "dotnet-sdk"
+    "rex-app"
   ];
 
   homebrew.masApps = {
