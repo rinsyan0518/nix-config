@@ -6,10 +6,20 @@
 make update && make build && make switch
 ```
 
-`make update` は `flake.lock` の更新をコミットまでする。
+`make update` は `flake.lock` と mise の更新を、別々にコミットまでする。
 
-- `make build` が失敗したら `git reset --keep HEAD~1` で戻し、数日おいてやり直す (多くは unstable 側の一時的な問題)。
+- `make build` が失敗したら、原因のほうのコミットを `git revert` で戻し、数日おいてやり直す (多くは unstable 側の一時的な問題)。
 - Homebrew のアプリは適用時には更新しない (`brew upgrade` で更新する)。
+
+### mise
+
+`make update` は、公開から3日以上たった版の中で一番新しいものに上げる。急ぎの修正は、版を指定して待たずに上げる。
+
+```
+make update-mise VERSION=2026.12.20 && make build && make switch
+```
+
+配布元の証明は確かめていない。確かめるなら `gh attestation verify <ダウンロードした .tar.gz> --repo jdx/mise`。
 
 ### 土台の版を上げる (5月と11月)
 

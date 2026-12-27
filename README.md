@@ -10,7 +10,7 @@ nix-darwin と home-manager でマシンの環境を管理する設定。
 
 ```
 make switch   # 適用する
-make update   # flake.lock を更新してコミットする
+make update   # flake.lock と mise を更新してコミットする
 ```
 
 ## ドキュメント
@@ -30,4 +30,5 @@ make update   # flake.lock を更新してコミットする
 | `modules/home/` | 機能ごとの部品 (リンクとツール) と、その組み合わせ (`profiles/`) |
 | `hosts/<構成名>/` | マシンごとの設定 |
 | `templates/private/` | 公開しないマシンの構成のひな形 (`nix flake init -t`) |
-| `dev/` | コミット前の検査 |
+| `pkgs/` | 自前のパッケージ定義 |
+| `dev/` | コミット前の検査、mise の更新コマンド |

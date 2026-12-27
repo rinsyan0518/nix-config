@@ -67,6 +67,7 @@ Claude Code の役割は、**このリポジトリ内のファイルを編集す
 - 独自の仕掛けより、Nix でよく使われるパターンを選ぶ。
 - Nix のインストールには Determinate Nix を使う (`nix.enable = false`)。
 - 土台 (nixpkgs、nix-darwin、home-manager) は安定版で、3つの版をそろえる。CLI ツールは `pkgs.unstable` から入れる。
+  - 例外: nixpkgs の更新が遅くて困るものだけ、公式のビルド済みバイナリを `pkgs/<名前>.nix` で入れる。
 - GitHub Actions で使うアクションは、コミットの SHA で固定し、版をコメントに書く (`uses: owner/repo@<SHA> # vX.Y.Z`)。
 - GUI アプリは nix-darwin から Homebrew で入れる。書いていないものは消さない (`cleanup = "none"`)。
 - Nix の既定値で、頼んでいないもの (鍵、設定ファイル、サービスなど) が作られる場合は、止める案を出す。空のフォルダのような無害なものは報告だけでよい。

@@ -31,6 +31,7 @@ flake.nix
 | マシンだけのもの、`stateVersion`、`dotfiles.dir` | `hosts/<構成名>/` |
 
 - ツールは `pkgs.unstable` から入れる。土台 (nixpkgs、nix-darwin、home-manager) は安定版で、3つの版をそろえる。
+- 例外: nixpkgs の更新が遅くて困るものだけ、公式のビルド済みバイナリを `pkgs/<名前>.nix` で入れる。
 - `pkgs.unstable` には nixpkgs の設定 (`allowUnfree` など) が効かない。unfree のものが必要になったら overlay を直す。
 - home の部品に `nixpkgs.config` / `nixpkgs.overlays` を書かない。`mkDarwin` (`useGlobalPkgs`) では評価が止まる。
 - `darwinModules.apps` は `homebrew.enable` を持たないので、`base` と一緒に使う。

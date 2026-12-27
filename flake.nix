@@ -120,6 +120,8 @@
         system:
         {
           inherit (home-manager.packages.${system}) home-manager;
+          # make update が使う
+          update-mise = import ./dev/update-mise.nix { pkgs = nixpkgs.legacyPackages.${system}; };
         }
         // nixpkgs.lib.optionalAttrs (system == "aarch64-darwin") {
           inherit (nix-darwin.packages.${system}) darwin-rebuild;
