@@ -4,7 +4,6 @@ nix-darwin と home-manager でマシンの環境を管理する設定。
 
 個人用の設定です。設定は予告なく変更します。
 
-- 設定ファイルの中身は別の dotfiles リポジトリにあり、ここではリンクを張るだけ。
 - CLI ツールは Nix (`nixpkgs-unstable`)、GUI アプリは nix-darwin から Homebrew で入れる。
 - macOS のシステム設定も管理する。
 

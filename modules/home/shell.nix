@@ -11,13 +11,18 @@ in
 
   xdg.configFile = {
     "zsh".source = link "xdg_config/zsh";
-    "direnv".source = link "xdg_config/direnv";
     "sheldon".source = link "xdg_config/sheldon";
     "starship.toml".source = link "xdg_config/starship.toml";
   };
 
+  programs.direnv = {
+    enable = true;
+    package = pkgs.unstable.direnv;
+    nix-direnv.package = pkgs.unstable.nix-direnv;
+    config.global.hide_env_diff = true;
+  };
+
   home.packages = with pkgs.unstable; [
-    direnv
     sheldon
     starship
   ];

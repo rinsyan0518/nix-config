@@ -59,7 +59,8 @@ Claude Code の役割は、**このリポジトリ内のファイルを編集す
 
 ## 所有者が決めた方針 (変える前に確認する)
 
-- 設定ファイルの中身は、既存の dotfiles リポジトリのものをそのまま使う。Nix に設定ファイルを生成させない (`programs.git` などは使わない)。
+- 設定ファイルを dotfiles に置くか、Nix で作る (`programs.*`) かは、新しく足すたびに所有者へ確認する。
+  - すでに dotfiles にあるものは、Nix からリンクを張って使う。Nix で作る形に変えるときも確認する。
 - dotfiles へのリンクは Nix (home-manager の `mkOutOfStoreSymlink`) で張る。リンク先は dotfiles の実ファイル。
 - 既存の dotfiles の実ファイルを壊さない。既存のファイルを退避・上書きする設定 (`backupFileExtension` など) は使わない。
 - Nix をやめられる構成にする。やめた後も dotfiles がそのまま使えること。
